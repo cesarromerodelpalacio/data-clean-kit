@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Clean Kit — limpia y fusiona hojas, en local</title>
+<meta name="description" content="Quita duplicados, normaliza y une CSV/Excel en local. Sin subir tus datos a la nube.">
+<style>
+  :root{--bg:#0a0f15;--card:#1b2836;--ink:#eaf2f7;--muted:#8aa0b2;--line:#26384a;--accent:#2dd4bf}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:'Segoe UI',system-ui,sans-serif;line-height:1.5}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;background:rgba(10,15,21,.75);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+  .brand{display:flex;gap:12px;align-items:center;font-weight:800}
+  .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--accent),#0ea5a0);display:grid;place-items:center;color:#06231f;font-weight:900}
+  .btn{display:inline-flex;gap:8px;align-items:center;padding:13px 22px;border-radius:11px;font-weight:700;border:0;cursor:pointer;text-decoration:none}
+  .btn-p{background:var(--accent);color:#06231f}
+  .hero{padding:84px 0 60px;text-align:center;background:radial-gradient(700px 380px at 50% -10%,rgba(45,212,191,.16),transparent 60%)}
+  .kick{color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+  h1{font-size:52px;line-height:1.05;letter-spacing:-.025em;margin:18px 0}
+  h1 .hl{color:var(--accent)}
+  .sub{color:var(--muted);font-size:20px;max-width:620px;margin:0 auto 28px}
+  section{padding:60px 0;border-top:1px solid var(--line)}
+  h2{font-size:32px;letter-spacing:-.02em;margin-bottom:12px}
+  .lead{color:var(--muted);font-size:18px;max-width:640px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+  @media(max-width:800px){.grid{grid-template-columns:1fr}h1{font-size:38px}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+  .card .ico{font-size:26px;margin-bottom:12px}.card h3{font-size:19px;margin-bottom:6px}.card p{color:var(--muted);font-size:15px}
+  .code{background:#0c141d;border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:26px;font-family:Consolas,monospace;font-size:14px;color:#cfe3ee;overflow:auto}
+  footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:14px;text-align:center}
+</style></head><body>
+<nav><div class="wrap"><div class="brand"><span class="mark">DC</span> Data Clean Kit</div>
+<a class="btn btn-p" href="https://github.com/cesarromerodelpalacio/data-clean-kit" target="_blank" rel="noopener">Ver en GitHub</a></div></nav>
+<header class="hero"><div class="wrap">
+<span class="kick">Datos limpios, sin la nube</span>
+<h1>Duplicados y basura<br><span class="hl">fuera en un clic.</span></h1>
+<p class="sub">Quita duplicados, recorta espacios, elimina filas/columnas vacias y une varias hojas. Todo en local.</p>
+<a class="btn btn-p" href="https://github.com/cesarromerodelpalacio/data-clean-kit" target="_blank" rel="noopener">Ver el proyecto</a>
+</div></header>
+<section><div class="wrap"><h2>Que hace</h2><p class="lead">De una hoja sucia a una limpia y lista, con un reporte de lo que cambio.</p>
+<div class="grid">
+<div class="card"><div class="ico">&#128465;</div><h3>Sin duplicados</h3><p>Por fila completa o por las columnas clave que elijas.</p></div>
+<div class="card"><div class="ico">&#129529;</div><h3>Normaliza</h3><p>Recorta espacios, unifica mayus/minus y quita filas y columnas vacias.</p></div>
+<div class="card"><div class="ico">&#128279;</div><h3>Fusiona hojas</h3><p>Une varios CSV/Excel de una carpeta en uno solo.</p></div>
+</div>
+<div class="code">cleankit ./carpeta_con_hojas --dedupe-by email --excel</div>
+</div></section>
+<footer>Data Clean Kit &middot; Licencia MIT &middot; Hecho por Cesar Romero del Palacio</footer>
+</body></html>

@@ -1,0 +1,41 @@
+Metadata-Version: 2.4
+Name: data-clean-kit
+Version: 0.1.0
+Summary: Limpia y fusiona CSV/Excel: dedupe, normaliza, quita vacios, une hojas. Local.
+Author: Cesar Romero del Palacio
+License: MIT
+Keywords: data-cleaning,csv,excel,dedupe,merge,automation
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: openpyxl>=3.1
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: pyinstaller>=6.0; extra == "dev"
+Dynamic: license-file
+
+# Data Clean Kit
+
+Limpia y fusiona hojas **CSV/Excel** en local: quita **duplicados**, normaliza
+(espacios, mayus/minus), elimina **filas y columnas vacias** y **une varios CSV**
+en uno. Determinista y sin subir tus datos a ninguna nube.
+
+Hecho por **Cesar Romero del Palacio** · Licencia MIT · datos de ejemplo sinteticos.
+
+## Uso
+
+```bash
+pip install -e .
+# Limpiar un archivo (dedupe por toda la fila, trim, quita vacios)
+cleankit examples/dirty.csv --excel
+# Dedupe por columnas clave
+cleankit datos.csv --dedupe-by email --dedupe-by city
+# Fusionar todos los CSV/Excel de una carpeta y limpiar
+cleankit ./carpeta_con_hojas -o outputs
+```
+
+## Desarrollo
+```bash
+pip install -e ".[dev]"
+pytest -v
+```

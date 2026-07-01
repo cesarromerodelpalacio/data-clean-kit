@@ -1,0 +1,7 @@
+name,email,city,empty_col
+Ana, ana@x.com ,Madrid,
+Ana,ana@x.com,Madrid,
+Luis,luis@x.com,Sevilla,
+,,,
+Marta,marta@x.com, Sevilla ,
+Luis,luis@x.com,Sevilla,

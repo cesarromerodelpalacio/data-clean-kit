@@ -1,0 +1,4 @@
+DATA CLEAN KIT
+==============
+Limpia y fusiona CSV/Excel (duplicados, espacios, vacios, union de hojas). Todo local.
+Ejemplo: examples\dirty.csv

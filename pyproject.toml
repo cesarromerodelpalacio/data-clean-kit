@@ -1,0 +1,27 @@
+[project]
+name = "data-clean-kit"
+version = "0.1.0"
+description = "Limpia y fusiona CSV/Excel: dedupe, normaliza, quita vacios, une hojas. Local."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Cesar Romero del Palacio" }]
+keywords = ["data-cleaning", "csv", "excel", "dedupe", "merge", "automation"]
+dependencies = ["openpyxl>=3.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pyinstaller>=6.0"]
+
+[project.scripts]
+cleankit = "cleankit.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

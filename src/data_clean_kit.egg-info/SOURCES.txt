@@ -1,0 +1,15 @@
+LICENSE
+README.md
+pyproject.toml
+src/cleankit/__init__.py
+src/cleankit/__main__.py
+src/cleankit/clean.py
+src/cleankit/cli.py
+src/cleankit/reader.py
+src/data_clean_kit.egg-info/PKG-INFO
+src/data_clean_kit.egg-info/SOURCES.txt
+src/data_clean_kit.egg-info/dependency_links.txt
+src/data_clean_kit.egg-info/entry_points.txt
+src/data_clean_kit.egg-info/requires.txt
+src/data_clean_kit.egg-info/top_level.txt
+tests/test_cleankit.py
